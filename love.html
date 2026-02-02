@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY VALENTINE</title>
+    <style>
+        body{
+            background-color: pink;
+            text-align: center;
+        }
+        h2{
+            margin: 30px;
+        }
+        #demande{
+            background-color: crimson;
+            border-radius: 8px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 5%;
+        }
+        button{
+            margin: 25px;
+            padding: 10px;
+            width: 100px;
+            background-color: hotpink; 
+            border: 0px; 
+            border-radius: 8px;   
+        }
+        button:hover{
+            background-color: pink;           
+        }
+
+        #no:hover {
+        opacity: 0;
+        pointer-events: none;
+        }
+
+        #accepter {
+        display: none;
+        background-color: crimson;
+        border-radius: 8px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 5%;
+        }
+
+    </style>
+    <script>
+        function confirm(){
+            document.getElementById("demande").style.display = "none";
+            document.getElementById("accepter").style.display = "block";
+        }
+    
+    </script>
+
+
+</head>
+<body>
+    <div id="demande">
+        <h2>WILL YOU BE MY VALENTINE</h2>
+        <button id="yes" onclick="confirm()">YES</button>
+        <button id="no">NO</button>
+    </div>
+
+    <div id="accepter">
+        <img src="istockphoto-1142683699-612x612.jpg" >
+    </div>
+</body>
+</html> 
